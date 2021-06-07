@@ -1,4 +1,4 @@
-# Building and run the project
+# Building and running the project
 Mon12 can be built and run from an IDE or from command line.
 
 ## Building and running the project in Netbeans
