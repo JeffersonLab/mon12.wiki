@@ -8,7 +8,8 @@ Mon12 can be built and run from an IDE or from command line.
 - Click on the ''Run'' button to start the GUI.
 
 ## Building and running the project from command line
-  mvn clean
-  mvn install
+- excuse the following commands to build the project"
+  ``mvn clean''
+  ``mvn install''
   java -Xmx2048m -Xms1024m -cp target/clas12mon-3.1-jar-with-dependencies.jar org.clas.viewer.EventViewer
  
