@@ -9,8 +9,11 @@ Mon12 can be built and run from an IDE or from command line.
 
 ## Building and running the project from command line
 - cd to the clas12mon directory and execute the following commands to build the project:
+
   `mvn clean`
+
   `mvn install`
 - run the executable script
+
   `./bin/mon12`
  
