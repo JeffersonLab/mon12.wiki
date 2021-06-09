@@ -1,6 +1,3 @@
-Welcome to the clas12mon wiki!
-
-
 ## How to build and run the application
 Mon12 can be built and run from an IDE or from command line.
 
