@@ -3,7 +3,8 @@ Mon12 can be built and run from an IDE or from command line.
 
 ### Building and running the project in Netbeans
 - From the ''File'' menu, select ''Open project...'' and select the clas12mon directory.
-- Right-click on the project and select ''Properties'' from the drop-down menu. Go to the ''Run'' option and add the following string in the VM field -DCLAS12DIR=path-to-your-coatjava-installation.
+- Right-click on the project and select ''Properties'' from the drop-down menu. Go to the ''Run'' option and add the following string in the VM field -DCLAS12DIR=path-to-your-coatjava-installation. See the the following picture as an example.
+![](https://github.com/JeffersonLab/clas12mon/blob/master/images/Screen%20Shot%202021-06-03%20at%2017.47.08.png)
 - Click on the ''Build'' or ''Clean&Build'' button to compile the project.
 - Click on the ''Run'' button to start the GUI.
 
