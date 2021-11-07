@@ -14,7 +14,9 @@ Mon12 can be built and run from an IDE or from command line.
   `mvn clean`
 
   `mvn install`
-- run the executable script
+
+- Set the environment variable ''CLAS12DIR'' to point to your coatjava installation.
+- Run the executable script
 
   `./bin/mon12`
  
@@ -22,8 +24,7 @@ Mon12 can be built and run from an IDE or from command line.
 - Run the following command to visualize the available options
 
   `./bin/mon12 -h`
-- The output will look like the following:
-```java
+- The output will look like as follows:```java
 +-------------------------------------------------------------------------
 | Starting CLAS12 monitoring app
 +-------------------------------------------------------------------------
@@ -44,6 +45,12 @@ INSTALLATION DIRECTORY =  ./bin/..
   -logbook : Select electronic logbook (default = HBLOG)
      -tabs : Select active tabs, e.g. BST:FTOF (default = )
 ```
+- Use the ''-geometry' option to select the size of the GUI window.
+- Use the option ''-tabs'' to select the subsystem tabs to be displayed. For example, the command
+
+  `./bin/mon12 -tabs "CND:CTOF"
+
+will activate only the CND and CTOF tabs and the corresponding summary tab, i.e. the CD tab. All other tabs will not be displayed. In this configuration, when uploading the histograms to the logbook or saving the plots to file, only the displayed tabs will be saved. If no ''-tabs'' option is specified, all the available tabs will be displayed.
 
 <!--
 ## Using sub-tabs
