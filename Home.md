@@ -47,11 +47,10 @@ INSTALLATION DIRECTORY =  ./bin/..
      -tabs : Select active tabs, e.g. BST:FTOF (default = All)
 ```
 - Use the ''-geometry' option to select the size of the GUI window.
-- Use the option ''-tabs'' to select the subsystem tabs to be displayed. For example, the command
+- Use the option ''-tabs'' to select the subsystem tabs to be displayed. For example, the command below will activate only the CND and CTOF tabs and the corresponding summary tab, i.e. the CD tab. All other tabs will not be displayed. In this configuration, when uploading the histograms to the logbook or saving the plots to file, only the displayed tabs will be saved. If no ''-tabs'' option is specified, all the available tabs will be displayed.
 
   `./bin/mon12 -tabs "CND:CTOF"`
 
-will activate only the CND and CTOF tabs and the corresponding summary tab, i.e. the CD tab. All other tabs will not be displayed. In this configuration, when uploading the histograms to the logbook or saving the plots to file, only the displayed tabs will be saved. If no ''-tabs'' option is specified, all the available tabs will be displayed.
 - Use the option ''-logbook'' to select the logbook where to save histogram pictures. The default is ''HBLOG''.
 
 <!--
