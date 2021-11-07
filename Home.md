@@ -20,7 +20,7 @@ Mon12 can be built and run from an IDE or from command line.
  
 
 
-
+<!--
 ## Using sub-tabs
 Each detector monitor has 1 sub-tab by default.
 To add additional sub-tabs, see DCmonitor.java as an example.
@@ -64,3 +64,4 @@ and an @Override setCanvasUpdate(int time) method as been added:
         this.getDetectorCanvas().getCanvas("canvas2").initTimer(time);
     }
 ```
+-->
