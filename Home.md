@@ -24,7 +24,8 @@ Mon12 can be built and run from an IDE or from command line.
 - Run the following command to visualize the available options
 
   `./bin/mon12 -h`
-- The output will look like as follows:```java
+- The output will look like as follows:
+```java
 +-------------------------------------------------------------------------
 | Starting CLAS12 monitoring app
 +-------------------------------------------------------------------------
