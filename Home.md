@@ -18,7 +18,32 @@ Mon12 can be built and run from an IDE or from command line.
 
   `./bin/mon12`
  
+### Command line options
+- Run the following command to visualize the available options
 
+  `./bin/mon12 -h`
+- The output will look like the following:
+```java
++-------------------------------------------------------------------------
+| Starting CLAS12 monitoring app
++-------------------------------------------------------------------------
+INSTALLATION DIRECTORY =  ./bin/..
+
+
+
+*******************************************
+*      PROGRAM USAGE : by OptionParser    *
+*******************************************
+
+
+
+     Usage : mon12 
+
+   Options :
+ -geometry : Select window size, e.g. 1600x1200 (default = 1600x1000)
+  -logbook : Select electronic logbook (default = HBLOG)
+     -tabs : Select active tabs, e.g. BST:FTOF (default = )
+```
 
 <!--
 ## Using sub-tabs
